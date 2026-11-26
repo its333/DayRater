@@ -2,7 +2,7 @@
 
 Rate your day from 1 to 10 and see how your days go over time. One web app that installs on both iPhone and Android and works offline.
 
-**Open:** https://its333.github.io/dayrater/
+**Open:** https://its333.github.io/DayRater/
 
 ## Install
 - **iPhone:** open the link in Safari → Share → **Add to Home Screen**.
