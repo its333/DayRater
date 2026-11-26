@@ -25,5 +25,6 @@ Stored only on the phone (browser storage for this site); nothing is sent anywhe
 ## Development
 Plain HTML/CSS/JS, no build step. Files: `index.html`, `styles.css`, `app.js` (all logic), `sw.js` (offline cache), `manifest.webmanifest`, `icons/` (PNGs exported from `icons/icon.svg`), `fonts/` (Roboto, Apache 2.0).
 - Run locally: `python3 -m http.server 8080` in this folder, open http://localhost:8080.
+- GitHub Pages publishes from the `gh-pages` branch: after pushing `main`, also run `git push origin main:gh-pages`.
 - When changing files, bump `VERSION` in `sw.js` so phones pick up the update (they refresh in the background and show it on the next launch).
 - Colors are the Material 3 tonal palette generated from seed `#3F51B5`.
