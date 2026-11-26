@@ -1,6 +1,6 @@
 // Offline support: serve the app from cache, refresh the cache in the background.
 // Bump VERSION whenever files change so old caches are cleared.
-const VERSION = "dayrater-v1";
+const VERSION = "dayrater-v2";
 const FILES = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "fonts/roboto.woff2",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png",

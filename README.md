@@ -23,7 +23,7 @@ Stored only on the phone (browser storage for this site); nothing is sent anywhe
 - **Import** reads the same file and merges it in (days in the file replace the same days on the phone). It also accepts CSVs exported by the old native Android app.
 
 ## Development
-Plain HTML/CSS/JS, no build step. Files: `index.html`, `styles.css`, `app.js` (all logic), `sw.js` (offline cache), `manifest.webmanifest`, `icons/`, `fonts/` (Roboto, Apache 2.0).
+Plain HTML/CSS/JS, no build step. Files: `index.html`, `styles.css`, `app.js` (all logic), `sw.js` (offline cache), `manifest.webmanifest`, `icons/` (PNGs exported from `icons/icon.svg`), `fonts/` (Roboto, Apache 2.0).
 - Run locally: `python3 -m http.server 8080` in this folder, open http://localhost:8080.
 - When changing files, bump `VERSION` in `sw.js` so phones pick up the update (they refresh in the background and show it on the next launch).
 - Colors are the Material 3 tonal palette generated from seed `#3F51B5`.
